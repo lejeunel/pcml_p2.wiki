@@ -1,0 +1,1 @@
+A CNN was built using the TensorFlow framework. It consists of 2 layers of depth 32 and 64 with ReLu activation and pooling layers dividing by 2 the output size, plus a fully connected hidden layer. Image patch size 16x16 and a filter of 3x3 is applied for the convolution re generating the best results. Data augmentation is generated through rotation 90,180,270 degrees. 
